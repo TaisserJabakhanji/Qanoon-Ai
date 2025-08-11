@@ -1,0 +1,298 @@
+@import url('variables.css');
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--mainBgColor--);
+    font-family: var(--enFontFamily--);
+    font-style: var(--enFontStyle--);
+    font-weight: 700;
+}
+
+.container {
+    width: 98%;
+    margin: 10px auto;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: 15px;
+    min-height: 100vh;
+}
+
+.nav {
+    width: 100%;
+    background-color: rgba(212, 212, 212, 0.1);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border-radius: 15px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 5px 15px 0px;
+}
+
+.nav-sections {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-content: center;
+    justify-content: center;
+}
+
+.nav-sections li {
+    list-style-type: none;
+    text-align: center;
+}
+
+.nav-sections li a {
+    text-decoration: none;
+    color: var(--mainTextColor--);
+    font-size: 1.1rem;
+}
+
+.nav-sections li a:hover {
+    font-size: 1.18rem;
+    padding-right: 2px;
+}
+
+.nav-registeration {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-content: center;
+    text-align: center;
+}
+
+
+.nav-registeration a {
+    text-decoration: none;
+    color: var(--mainTextColor--);
+    font-size: 1.1rem;
+}
+
+.nav-registeration a:hover {
+    font-size: 1.18rem;
+    padding-right: 2px;
+}
+
+.footer {
+    width: 100%;
+    background-color: rgba(212, 212, 212, 0.1);
+    border-radius: 9px;
+    padding: 10px 0;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 5px 15px 0px;
+    color: var(--mainTextColor--);
+    max-height: fit-content;
+}
+
+.footer p {
+    text-align: center;
+}
+
+.container .content {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 15px;
+    color: var(--mainTextColor--);
+}
+
+.content-middle {
+    text-align: center;
+    /* display: grid; */
+}
+
+.content-middle h3 {
+    margin-top: 10px;
+}
+.content-middle p {
+    width: 90%;
+    margin: 2% auto;
+    text-align: justify;
+}
+
+.content-middle .input {
+    display: inline-flex;
+    color: var(--mainTextColor--);
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+}
+
+.content .content-middle input {
+    /* margin-top: 3.5%; */
+    /* width: 75%; */
+    text-align: left;
+    background-color: rgba(212, 212, 212, 0.1);
+    padding: 15px 8px;
+    border-radius: 8px;
+    border: 0px solid;
+    color: var(--mainTextColor--);
+    outline: none;
+    width: 90%;
+    margin-top: 15px;
+}
+
+.content-middle .input button {
+    background-color: rgba(212, 212, 212, 0.2);
+    border: 0;
+    outline: none;
+    padding: 10px 13px;
+    border-radius: 7.5px;
+    color: var(--mainTextColor--);
+    font-family: var(--enFontFamily--);
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    position: absolute;
+    right: 35px;
+    margin-top: 13px;
+}
+
+.content-middle .input input::placeholder {
+    color: var(--mainTextColor--);
+    font-family: var(--enFontFamily--);
+    /* letter-spacing: 2px; */
+    padding-left: 8px;
+}
+
+
+.content-right p, .content-left p, .content-middle p {
+    /* text-align: justify; */
+    margin-top: 15px;
+}
+
+.content-right h3, .content-left h3, .content-middle h3 {
+    margin-top: 15px;
+}
+
+.content-left, .content-right, .content-middle {
+    background-color: rgba(212, 212, 212, 0.1);
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 5px 15px 0px;
+    border-radius: 12px;
+    padding: 22px 12px;
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+.burger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: #333;
+    transition: 0.3s ease;
+}
+
+
+@media only screen and (max-width: 768px) {
+
+    .nav-sections, .nav-registeration {
+        display: none;
+    }
+
+    .container .content{
+        display: flex;
+        flex-direction: column;
+    }
+    .footer {
+        position: relative;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .burger {
+    display: flex;
+    }
+
+    .nav {
+    position: relative;
+    }
+
+    .nav-sections,
+    .nav-registeration {
+    display: none;
+    flex-direction: column;
+    background-color: var(--mainBgColor--);
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+    }
+
+    .nav-sections.show,
+    .nav-registeration.show {
+    display: flex;
+    }
+
+    .burger {
+    display: flex;
+    position: absolute;
+    right: 0;
+    margin-right: 25px;
+    margin-top: 27px;
+    }
+
+  /* حركة البرغر لما يفتح */
+    .burger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    }
+    .burger.active span:nth-child(2) {
+    opacity: 0;
+    }
+    .burger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    }
+
+    .nav-sections {
+        margin-top: 70px;
+    }
+
+    .nav-sections li, .nav-registeration a  {
+        padding: 10px 0;
+    }
+
+    .burger span {
+        background-color: var(--mainTextColor--);
+    }
+}
+
+.content-right button, .content-left button {
+    width: 25%;
+    border-radius: 6px;
+    outline: none;
+    border: 0px;
+    margin-top: 30px;
+    padding: 6px 0;
+    background-color: rgba(212, 212, 212, 0.3);
+    color: var(--mainTextColor--);
+    font-weight: 700;
+    font-size: 0.9rem;
+    margin-left: 37.3%;
+}
+
+.content-middle button {
+    width: 12.5%;
+    border-radius: 6px;
+    outline: none;
+    border: 0px;
+    margin-top: 30px;
+    padding: 6px 0;
+    background-color: rgba(212, 212, 212, 0.3);
+    color: var(--mainTextColor--);
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.content-middle .price-tag, .content-left .price-tag, .content-right .price-tag {
+    text-align: center;
+}

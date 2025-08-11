@@ -1,0 +1,12 @@
+:root {
+    --mainBgColor-- : rgba(11,16,45,255);
+    --mainTextColor-- : rgba(209,183,158,255);
+    --navbarItemHoverBgColor-- : rgba(108, 117, 106, 0.2);
+    --arFontFamily-- : "Aref Ruqaa", serif;
+    --arFontStyle-- : normal;
+    --arFontWieght-- : 400;
+    --enFontFamily-- : "Libertinus Sans", sans-serif;
+    --enFontStyle-- : normal;
+    --enFontWieght-- : 400;
+
+}
